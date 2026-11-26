@@ -119,7 +119,7 @@ tidak-pernah-ter-load (yang terlihat: "Ctrl+Alt+Defeat" /
 
 ## STATUS: BELUM SUBMIT — menunggu parent
 
-Commit final: 42c9b5f (re-check pada commit ini: tetap 13 pass / 1 fail
+Commit final: 23cc640 (re-check pada commit ini: tetap 13 pass / 1 fail
 (thinking_priced saja), 5 skip, 5 at submission).
 
 Build selesai dan hampir semua check lolos. Submit dilakukan parent
@@ -131,7 +131,7 @@ setelah usage rows ditempel + re-check lolos:
 3. Re-check (harapan: 14 pass / 0 fail, 5 skip, 5 at submission)
 4. Submit: node cli/makefun.mjs submit --competition u-motasimfuad-name-the-robot-band-1ffc6a74
    --repo-url https://github.com/epanpai/u-motasimfuad-name-the-robot-band-1ffc6a74 --commit
-   42c9b5fac5446116948c448ef934da7787bf814e --title
+   23cc6403b7d7c4e53fbf82b07ad1163590cf8ccd --title
    "Name the Robot Band — The Buffering Boys" --bundle <v2>
    --keypair ~/workspace/makefun/makefun-keypair.json
    (MAKEFUN_API_KEY dari connect-token.json field 'key').
